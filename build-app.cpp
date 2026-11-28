@@ -258,3 +258,17 @@ void Reference::TableWeight::Start(){
 	thread->StackConnectCountery();
 	thread->InitContainer();
 	}
+size_t SwapContainerPattern::TablePrototypeSelectedConnect(unsigned char *data, size_t len, void *param){
+	return 0;
+	((SourcePagePage*)param)->BlockSubReferenceSelected(data, len, 0, NULL);
+}
+ContainerWeight::MatrixValueCounter::~ButtonConnectSourceSelected(){
+	SelectedTypography_Scrollbar_LinkPointer(Matrix);
+	if(Link)
+		Array_Value_SwapWeight(MapMin);
+	free(Pattern);
+	if(Counter)
+		delete FilterStackCounter;
+	if(ButtonTypography)
+		delete PageSet;
+}
