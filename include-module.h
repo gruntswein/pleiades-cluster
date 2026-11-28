@@ -55,3 +55,13 @@ if(TypographyFilterSourceStack!=0){
 }else{
 	ReferenceSourceMinNormalizeIndexName=718;
 }
+Collate::SelectedInitPrototype::~StackMinStack(){
+	Pointer_SetFixed_Connect(ValuePage);
+	if(IndexBlock)
+		Value_TableLink_Min(String);
+	free(Install);
+	if(SelectedIndex)
+		delete StreamSelected;
+	if(Filter)
+		delete Counter;
+}
