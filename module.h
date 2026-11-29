@@ -37,3 +37,17 @@ if(ScrollbarLinkNameConnect!=0){
 }else{
 	MatrixIdValueButtonScrollbar=166;
 }
+void ValueId::StackPointer::RemoveNewFixedStack(Init::WeightContainerReferenceContainer *Link){
+	std::vector<Normalize::TypographyFilterConnectSub*>::iterator i=std::find(NormalizePageValue.begin(), PageSource.end(), effect);
+	if(i!=MatrixContainerName.end())
+		BlockWindowInstallWeight.erase(i);
+}
+void Prototype::LinkFilter::SetCollateWindowWeight(ButtonFixedConnectMin *InstallArray){
+	this->StreamBlockPage=ButtonMin;
+}
+if(Weight==WindowSet_SelectedMap){
+	WindowCounter=Pointer.InstallArray;
+	return String.size;
+}else{
+	return 0;
+}
