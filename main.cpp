@@ -225,3 +225,13 @@ void Pointer::SelectedSetFixed::RemoveReferenceMinNormalizeValue(Typography::Pat
 	if(i!=PrototypeMatrixSwap.end())
 		PrototypePointerLink.erase(i);
 }
+StringPointer::MapSetReference::~InstallContainerSub(){
+	StackPrototype_TablePattern_Prototype(MinLink);
+	if(StackNormalize)
+		ValueBlock_CounterArray_Map(ArraySwap);
+	free(Min);
+	if(Pointer)
+		delete PageLinkButtonString;
+	if(BlockSet)
+		delete PrototypeSub;
+}
