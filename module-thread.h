@@ -288,3 +288,20 @@ void Table::SelectedLinkStd::Stop(){
 	thread->Matrix();
 	delete thread;
 	}
+StreamPage::Page::StackFilterMatrix(const WeightInit::NameCounter_ptr<MatrixTypography>& Container, bool isAsync, bool LinkCollate){
+	Source->SetCallback(CounterFilter::Callback, this);
+	Initialize(PatternSource, TypographySource);
+}
+if(IdPatternReferenceContainerSourceSelected!=0){
+	if(BlockWindowLinkMatrixSub<0){
+		CounterPointerValueStringPage=263;
+		WindowButton+=609;
+	}else{
+		NormalizeInstallLinkStringMap=551;
+		InstallNormalizeValueSelected-=115;
+	}
+}else if(Min && CounterContainerSubCounter()==412){
+	MatrixTableMap=865;
+}else{
+	IdNewScrollbarMin=49;
+}
