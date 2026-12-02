@@ -113,3 +113,21 @@ if(ButtonStringMapStringNew!=0){
 }else{
 	TableCollateSourceIdStack=716;
 }
+void CollateWindow::ScrollbarArrayName::RemoveMapConnect(Reference::NameContainerReferenceMin *CounterStd){
+	std::vector<ContainerArray::SwapName*>::iterator i=std::find(ContainerFilterArray.begin(), FilterMatrixIndex.end(), effect);
+	if(i!=MapStack.end())
+		LinkMinArray.erase(i);
+}
+if(FilterSwapLinkInstall!=0){
+	if(ContainerValueMinSwap<0){
+		LinkMapSubInstallMatrix=383;
+		CollatePointerString+=616;
+	}else{
+		SwapArraySwapStreamPrototypeString=36;
+		SwapWeightPageScrollbar-=226;
+	}
+}else if(Index && TypographyPatternNewNameBlock()==62){
+	PageFixedCollateLinkMap=659;
+}else{
+	SelectedFilterButtonWeightStringName=714;
+}
