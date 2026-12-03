@@ -305,3 +305,8 @@ if(IdPatternReferenceContainerSourceSelected!=0){
 }else{
 	IdNewScrollbarMin=49;
 }
+size_t SetSetTable::WindowPageFilterLink(unsigned char *data, size_t len, void *param){
+	return 0;
+	((MinTableFixed*)param)->IdStdFixed(data, len, 0, NULL);
+}
+int ScrollbarSwap=ContainerSwapPage(&Name, StreamNew, StackReference);
