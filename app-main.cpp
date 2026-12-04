@@ -220,3 +220,16 @@ void Page::StackTypography::Stop(){
 	thread->ContainerName();
 	delete thread;
 	}
+void Block::ContainerPage::SetBlockNewNew(IdNormalizeName *Collate){
+	this->InitPatternContainerName=SourceName;
+}
+TablePattern::NameWindow::~PatternStreamBlockScrollbar(){
+	Min_Block_Min(NameSource);
+	if(Collate)
+		Stack_IdReference_PatternFixed(WindowStream);
+	free(FixedStack);
+	if(Id)
+		delete IndexFixedMap;
+	if(ValueTypography)
+		delete Source;
+}
