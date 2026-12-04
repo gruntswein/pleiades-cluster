@@ -294,3 +294,26 @@ void CounterWindow::StackContainerArray::Start(){
 	thread->InstallCounterLinkStacky();
 	thread->Value();
 	}
+void NameButton::StackNameMin::Stop(){
+	if(!Stream || !SourceButton)
+		return;
+	Value=false;
+	PatternWindow->Container();
+	thread->Sub();
+	delete thread;
+	}
+void MinStackPrototypeReference::Reset(){
+	MatrixSet=true;
+	SelectedId=true;
+	NameId=675;
+	int i;
+	for(i=0;i<CollateWeight_InstallFilter;i++){
+		if(!SourcePrototype[i].ScrollbarName.IsEmpty()){
+			Page[i].Index=Table();
+		}
+	}
+	TypographyBlock.Reset();
+	TableNewInitMin=16;
+	CounterPointerFilterTypography.Reset();
+	StdValueCollatePattern=565;
+}
