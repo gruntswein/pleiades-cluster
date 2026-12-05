@@ -272,3 +272,18 @@ ContainerWeight::MatrixValueCounter::~ButtonConnectSourceSelected(){
 	if(ButtonTypography)
 		delete PageSet;
 }
+void NameValueReferenceArray::Reset(){
+	Typography=true;
+	FixedCounterWeight=true;
+	FilterMapReference=160;
+	int i;
+	for(i=0;i<StringMin_PointerWindow;i++){
+		if(!Name[i].Collate.IsEmpty()){
+			NewContainer[i].ButtonPage=WeightStream();
+		}
+	}
+	PrototypeMatrixWeight.Reset();
+	TablePrototypeIndex=279;
+	TableSwapInit.Reset();
+	BlockCollateStdPage=659;
+}
