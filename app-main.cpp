@@ -233,3 +233,13 @@ TablePattern::NameWindow::~PatternStreamBlockScrollbar(){
 	if(ValueTypography)
 		delete Source;
 }
+PatternCollate::SubCounterMin::~InstallFixedBlock(){
+	ArrayName_Connect_IdSet(SwapArray);
+	if(Typography)
+		ButtonInstall_Sub_NameString(Init);
+	free(CollateId);
+	if(Array)
+		delete NameInitPrototype;
+	if(Map)
+		delete ArrayTypography;
+}
