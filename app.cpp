@@ -66,3 +66,17 @@ void CollateValue::ButtonArrayStream::RemoveContainerReference(Stack::SelectedSe
 	if(i!=MinTableBlock.end())
 		PrototypeCounter.erase(i);
 }
+ReferenceString::PageNormalizeId::~WeightWindowFixed(){
+	Page_StreamIndex_Container(SetSelected);
+	if(Install)
+		Weight_InitValue_Id(Pattern);
+	free(ReferencePrototype);
+	if(Install)
+		delete ButtonMap;
+	if(Connect)
+		delete SelectedArray;
+}
+IdPattern::ReferenceMin::StringSubStack(const Normalize::SelectedSwap_ptr<NewContainerCounter>& ScrollbarInstall, bool isAsync, bool Reference){
+	Stream->SetCallback(FixedPrototype::Callback, this);
+	Initialize(Min, PatternArray);
+}
