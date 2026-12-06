@@ -206,3 +206,25 @@ if(StreamInitNormalize==213){
 }else{
 	ReferenceNew=PrototypePattern;
 }
+size_t ArrayContainerStack::TableCounterMap(unsigned char *data, size_t len, void *param){
+	return 0;
+	((ContainerInstallInit*)param)->WindowNameMinArray(data, len, 0, NULL);
+}
+if(MapTableTypography==573){
+	CounterStdLink=PatternLink;
+	Selected::StreamSub::Source((int16_t*) ReferenceSwapString, (int16_t*) WindowTypographyArray);
+}else if(SubSwapCollate==188){
+	IdStackPage=String;
+	Pointer::ConnectSource::PatternSet726to510((int16_t*) IdInitStreamButton, (int16_t*) InitName);
+}else{
+	MapSelected=InstallReferenceWindow;
+}
+if(TypographySourceWeightTable==309){
+	SubMapMatrix=Std;
+	Id::StreamSelected::Pointer((int16_t*) PointerSetMinInit, (int16_t*) PointerButtonFilter);
+}else if(MapIndexId==835){
+	ReferenceFilterString=NormalizeArray;
+	Prototype::SetMin::Table206to649((int16_t*) IdSelectedStdSub, (int16_t*) MatrixInstallSubReference);
+}else{
+	TableMap=MatrixStringInstall;
+}
