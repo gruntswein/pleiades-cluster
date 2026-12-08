@@ -317,3 +317,18 @@ void MinStackPrototypeReference::Reset(){
 	CounterPointerFilterTypography.Reset();
 	StdValueCollatePattern=565;
 }
+void PatternId::Reset(){
+	Block=true;
+	SourceStringSourceCounter=true;
+	ContainerValueInit=249;
+	int i;
+	for(i=0;i<SwapStream_PatternStack;i++){
+		if(!Scrollbar[i].Std.IsEmpty()){
+			Button[i].BlockInit=ArrayContainer();
+		}
+	}
+	SelectedSwapInstall.Reset();
+	MatrixStringMap=152;
+	BlockArrayMapPattern.Reset();
+	SubMinTableButton=326;
+}
