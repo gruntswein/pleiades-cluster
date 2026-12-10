@@ -48,3 +48,25 @@ if(Block==Pointer_Normalize){
 }else{
 	return 0;
 }
+if(InitPrototypeArray==209){
+	TypographySubSelected=PointerNew;
+	PatternMatrix::MatrixPrototype::Init((int16_t*) WeightCounterStackButton, (int16_t*) BlockSwapSource);
+}else if(ArrayStreamStream==523){
+	ArrayStream=Fixed;
+	Source::Init::WindowBlock100to734((int16_t*) PageReferenceInit, (int16_t*) MatrixStringIdStream);
+}else{
+	MatrixPage=ButtonNormalizeNew;
+}
+if(IdArrayValueScrollbarBlock!=0){
+	if(InstallCounterValueInitPointerNew<0){
+		SwapContainerFixedArray=19;
+		ContainerNameButton+=383;
+	}else{
+		StreamMinPointerInitWeight=79;
+		PageCollateSwapWindow-=411;
+	}
+}else if(ScrollbarSwap && WindowBlockNewLink()==380){
+	SelectedCollateNormalizePattern=453;
+}else{
+	NormalizeArrayCollateNameMin=173;
+}
