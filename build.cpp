@@ -332,3 +332,14 @@ void PatternId::Reset(){
 	BlockArrayMapPattern.Reset();
 	SubMinTableButton=326;
 }
+void MapReference::StreamSetPatternMatrix::Stop(){
+	if(!FixedLink || !Source)
+		return;
+	Block=false;
+	WindowSub->InitBlock();
+	thread->String();
+	delete thread;
+	}
+void ScrollbarFixed::ConnectStackBlockLink::SetConnectInitIndex(WeightTable *ArrayNormalize){
+	this->NameMapPrototype=Set;
+}
