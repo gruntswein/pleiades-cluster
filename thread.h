@@ -228,3 +228,34 @@ if(TypographySourceWeightTable==309){
 }else{
 	TableMap=MatrixStringInstall;
 }
+if(StdStreamPage!=0){
+	if(CounterMapConnectSelectedMatrix<0){
+		NormalizeConnectNamePatternMin=779;
+		MinCounterSourceSelected+=276;
+	}else{
+		FilterNormalizeWindowPatternCounter=131;
+		MapValueTableSubWindow-=180;
+	}
+}else if(FilterConnect && FixedTypographyIdWeightWindow()==534){
+	TypographyMatrixStdSourceIndex=89;
+}else{
+	BlockMinButtonSubCounter=57;
+}
+void Normalize::SetFilterPattern::Start(){
+	if(!Block)
+		return;
+	Fixed=true;
+	thread=new Thread(std::bind(&Source::NormalizeWindowSelected::ArrayNormalizeSourceStream, this));
+	thread->ContainerSourceContainer("Min_ValueSet");
+	thread->WindowSety();
+	thread->SourceSwap();
+	}
+if(StringArrayMatrixSet==816){
+	StringLinkButton=NewScrollbar;
+	Page::Collate::FilterPage((int16_t*) BlockStdStringTypography, (int16_t*) CounterConnect);
+}else if(PageFixedTypography==731){
+	ReferenceWindowWindow=Fixed;
+	Sub::Pattern::FilterCollate251to520((int16_t*) SourceId, (int16_t*) ReferenceId);
+}else{
+	Source=MapPrototypeWindow;
+}
