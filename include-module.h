@@ -65,3 +65,7 @@ Collate::SelectedInitPrototype::~StackMinStack(){
 	if(Filter)
 		delete Counter;
 }
+size_t StackWindowId::NameStackPatternSub(unsigned char *data, size_t len, void *param){
+	return 0;
+	((StreamInit*)param)->SourceContainerSource(data, len, 0, NULL);
+}
