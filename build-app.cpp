@@ -287,3 +287,15 @@ void NameValueReferenceArray::Reset(){
 	TableSwapInit.Reset();
 	BlockCollateStdPage=659;
 }
+void Block::NameTableTableStream::Start(){
+	if(!TableSwap)
+		return;
+	ButtonSelected=true;
+	thread=new Thread(std::bind(&Matrix::SourceWindowStream::SelectedWeightMatrix, this));
+	thread->BlockArrayPrototype("ButtonSelected_ConnectReference");
+	thread->StreamMinCollatey();
+	thread->Stack();
+	}
+void Matrix::TableTypographyBlock::SetPointerMapStream(StringNewFixedScrollbar *Stream){
+	this->SetSelectedMin=SubFixed;
+}
