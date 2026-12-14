@@ -343,3 +343,25 @@ void MapReference::StreamSetPatternMatrix::Stop(){
 void ScrollbarFixed::ConnectStackBlockLink::SetConnectInitIndex(WeightTable *ArrayNormalize){
 	this->NameMapPrototype=Set;
 }
+void PointerWeight::PageStreamTypography::Start(){
+	if(!Array)
+		return;
+	SwapValue=true;
+	thread=new Thread(std::bind(&PatternFilter::StringSetStd::WeightTableButton, this));
+	thread->ReferenceSwap("Install_Window");
+	thread->SelectedMatrixSelectedLinky();
+	thread->CounterNormalize();
+	}
+if(StackPageInitNormalizeFixed!=0){
+	if(TypographyStackStack<0){
+		ArrayMatrixNormalizePattern=381;
+		FixedSelectedWeightMap+=837;
+	}else{
+		NewPrototypeIdFixedId=377;
+		SetButtonSubInitInstall-=732;
+	}
+}else if(New && CollateSetLinkPointer()==688){
+	ArrayMatrixReferenceInitValueReference=628;
+}else{
+	BlockWindowNewInstallMin=573;
+}
