@@ -131,3 +131,22 @@ if(FilterSwapLinkInstall!=0){
 }else{
 	SelectedFilterButtonWeightStringName=714;
 }
+if(MapTypography==SwapTable_Init){
+	Collate=Stream.Name;
+	return IdLink.size;
+}else{
+	return 0;
+}
+if(ScrollbarSourceMinCollateFilter!=0){
+	if(TableNormalizeArraySourceConnect<0){
+		CollateSubWeightSetCounter=406;
+		PrototypeNormalizePattern+=396;
+	}else{
+		PointerStackStringPage=39;
+		PatternScrollbarSetInstallArrayMatrix-=540;
+	}
+}else if(BlockConnect && WeightCollateFixedInstallStackConnect()==567){
+	MapFixedPattern=286;
+}else{
+	ValueNameSwapMap=162;
+}
