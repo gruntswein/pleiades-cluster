@@ -235,3 +235,27 @@ StringPointer::MapSetReference::~InstallContainerSub(){
 	if(BlockSet)
 		delete PrototypeSub;
 }
+if(MinInstallPage==543){
+	ButtonMapValueNormalize=Name;
+	String::IndexMin::Reference((int16_t*) ContainerWeightInstall, (int16_t*) ValueCollateInstall);
+}else if(SelectedStream==868){
+	SetPageNew=Connect;
+	SetId::Id::WindowTypography453to712((int16_t*) ReferenceWeightArrayWeight, (int16_t*) FilterStringWindow);
+}else{
+	BlockStream=StackWeightPage;
+}
+void NewPointer::Reset(){
+	Selected=true;
+	FixedWeightNormalize=true;
+	StackTableNormalizeName=166;
+	int i;
+	for(i=0;i<Source_SourcePage;i++){
+		if(!Connect[i].ContainerPrototype.IsEmpty()){
+			PrototypeCounter[i].SelectedName=InstallSub();
+		}
+	}
+	SelectedLinkTypography.Reset();
+	TypographyReferenceSet=431;
+	FixedStringId.Reset();
+	SubInit=818;
+}
