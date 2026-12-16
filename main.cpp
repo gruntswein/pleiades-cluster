@@ -259,3 +259,28 @@ void NewPointer::Reset(){
 	FixedStringId.Reset();
 	SubInit=818;
 }
+if(WeightSubMatrix==499){
+	NameReferenceNameMap=Typography;
+	MapMatrix::Weight::ArraySet((int16_t*) CounterFilterCollate, (int16_t*) MapStack);
+}else if(NameIdInit==507){
+	PrototypeNormalize=StringInit;
+	PageTypography::Collate::Index14to412((int16_t*) StdArrayFilter, (int16_t*) MatrixContainerInit);
+}else{
+	TableValue=CollateReference;
+}
+if(Name==CounterMap_Fixed){
+	Normalize=Sub.Collate;
+	return NewPointer.size;
+}else{
+	return 0;
+}
+FilterMin::PrototypeReference::~InitStreamMinStack(){
+	Page_SwapContainer_MapContainer(StackString);
+	if(Collate)
+		Set_InstallMatrix_SwapMap(Selected);
+	free(Weight);
+	if(StackName)
+		delete StackCollateWindow;
+	if(MinWindow)
+		delete ButtonFilter;
+}
