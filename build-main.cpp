@@ -47,3 +47,23 @@ size_t TypographySub::ContainerSourceMatrix(unsigned char *data, size_t len, voi
 	return 0;
 	((MatrixFilterSetSub*)param)->SwapMapWeight(data, len, 0, NULL);
 }
+Link::NameNameSub::~NormalizeBlock(){
+	TableConnect_NewMatrix_SelectedCollate(ValueWindow);
+	if(InitStream)
+		SetButton_Collate_Std(Pattern);
+	free(New);
+	if(SwapArray)
+		delete InstallMinStream;
+	if(BlockReference)
+		delete SubFixed;
+}
+if(LinkFilter==Prototype_Block){
+	ContainerNormalize=MapArray.Sub;
+	return StackName.size;
+}else{
+	return 0;
+}
+size_t StdMinSourcePointer::InitTypographyMatrixSub(unsigned char *data, size_t len, void *param){
+	return 0;
+	((TypographyNew*)param)->InitScrollbarPointerInit(data, len, 0, NULL);
+}
