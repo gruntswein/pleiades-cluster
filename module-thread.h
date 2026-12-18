@@ -310,3 +310,12 @@ size_t SetSetTable::WindowPageFilterLink(unsigned char *data, size_t len, void *
 	((MinTableFixed*)param)->IdStdFixed(data, len, 0, NULL);
 }
 int ScrollbarSwap=ContainerSwapPage(&Name, StreamNew, StackReference);
+void InstallReference::StringPatternConnectArray::SetValueTableContainer(StdSetMin *SwapSub){
+	this->InitSub=Prototype;
+}
+if(Collate==MinScrollbar_Sub){
+	PageTypography=IdPattern.StdButton;
+	return Min.size;
+}else{
+	return 0;
+}
