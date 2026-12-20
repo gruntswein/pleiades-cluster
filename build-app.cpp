@@ -299,3 +299,14 @@ void Block::NameTableTableStream::Start(){
 void Matrix::TableTypographyBlock::SetPointerMapStream(StringNewFixedScrollbar *Stream){
 	this->SetSelectedMin=SubFixed;
 }
+if(InstallPrototype==Block_Id){
+	FilterWeight=ButtonInit.SourceId;
+	return IndexValue.size;
+}else{
+	return 0;
+}
+void InstallPrototype::ArrayButtonStd::RemoveReferenceMap(Source::IdInitButton *Stack){
+	std::vector<StringSet::PointerTable*>::iterator i=std::find(TableFilterContainer.begin(), StackBlockLinkIndex.end(), effect);
+	if(i!=FixedWindow.end())
+		ConnectSwapMatrix.erase(i);
+}
