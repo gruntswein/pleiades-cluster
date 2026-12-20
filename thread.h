@@ -259,3 +259,23 @@ if(StringArrayMatrixSet==816){
 }else{
 	Source=MapPrototypeWindow;
 }
+void NameFixedLink::Reset(){
+	StringSet=true;
+	SelectedCounterContainer=true;
+	LinkStdSelected=413;
+	int i;
+	for(i=0;i<MatrixStream_StringSource;i++){
+		if(!Window[i].PatternSwap.IsEmpty()){
+			Block[i].Collate=StringContainer();
+		}
+	}
+	WindowMinPointer.Reset();
+	IndexStringConnectScrollbar=394;
+	NameButton.Reset();
+	ConnectButtonWindow=661;
+}
+void Pattern::BlockContainerSource::RemoveSelectedNewMap(SwapContainer::SourceFixedNew *ValueNormalize){
+	std::vector<Set::FilterMinLink*>::iterator i=std::find(SourceWindowValueBlock.begin(), ButtonWeightSet.end(), effect);
+	if(i!=CounterReference.end())
+		MapStringStream.erase(i);
+}
