@@ -267,3 +267,11 @@ if(Table==CollateFixed_Stack){
 }else{
 	return 0;
 }
+void SelectedFilter::FilterCollateSet::Stop(){
+	if(!Min || !Matrix)
+		return;
+	PrototypeId=false;
+	Source->NewInit();
+	thread->Init();
+	delete thread;
+	}
