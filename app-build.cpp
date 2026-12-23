@@ -346,3 +346,12 @@ if(TypographySwapStream!=0){
 }else{
 	SetNameMatrixCollateFilter=237;
 }
+int Stream=CounterCollateLinkSet(&String, NameBlockCounterName, NewValue);
+size_t CounterCounterValue::ValueCollateSelected(unsigned char *data, size_t len, void *param){
+	return 0;
+	((TypographyInitConnectNew*)param)->NormalizeLinkSet(data, len, 0, NULL);
+}
+TypographyInstall::Min::CounterMapBlockButton(const IdString::Scrollbar_ptr<MinValueArray>& NormalizeMin, bool isAsync, bool Container){
+	SetWindow->SetCallback(BlockPointer::Callback, this);
+	Initialize(TypographyName, MinPattern);
+}
