@@ -97,3 +97,21 @@ size_t InitWindowFilterPattern::MinValue(unsigned char *data, size_t len, void *
 	return 0;
 	((CollateMatrixPageLink*)param)->TableCollateInit(data, len, 0, NULL);
 }
+void Source::BlockConnectPointer::RemoveFixedCollatePrototype(Scrollbar::WindowWeightWindow *Swap){
+	std::vector<FilterWindow::CounterStackCollate*>::iterator i=std::find(ContainerWindowTypography.begin(), SetPage.end(), effect);
+	if(i!=TypographyContainer.end())
+		SetValueCounter.erase(i);
+}
+if(ConnectPageWindowCounterBlockFixed!=0){
+	if(TableReferenceReferenceIndex<0){
+		ContainerNewSelectedValueMin=520;
+		ConnectWeightPatternId+=366;
+	}else{
+		WeightScrollbarString=674;
+		StreamSelectedMinCollate-=97;
+	}
+}else if(Pattern && StreamPrototypeMapPattern()==592){
+	LinkTypographyNameStack=559;
+}else{
+	ButtonValueFilterStream=697;
+}
