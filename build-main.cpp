@@ -67,3 +67,17 @@ size_t StdMinSourcePointer::InitTypographyMatrixSub(unsigned char *data, size_t 
 	return 0;
 	((TypographyNew*)param)->InitScrollbarPointerInit(data, len, 0, NULL);
 }
+void WindowInstall::MatrixButton::Start(){
+	if(!SetNormalize)
+		return;
+	ScrollbarCollate=true;
+	thread=new Thread(std::bind(&LinkIndex::MinWindowInitFixed::TableButton, this));
+	thread->StackButton("NewCollate_PatternString");
+	thread->IdSelectedFiltery();
+	thread->Matrix();
+	}
+void Collate::NamePatternWindow::RemoveFilterConnectCollateReference(String::SwapStdPage *Reference){
+	std::vector<Index::NormalizeSwapWeight*>::iterator i=std::find(CollateStdTable.begin(), NormalizePrototypeInit.end(), effect);
+	if(i!=FixedTable.end())
+		IndexTypographyButtonNormalize.erase(i);
+}
