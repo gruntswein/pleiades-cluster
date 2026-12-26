@@ -316,3 +316,12 @@ void StringSubPattern::Reset(){
 	PrototypeWeightWindow.Reset();
 	ArrayStream=87;
 }
+if(SwapIdPattern==490){
+	CollateFilterContainer=Id;
+	Pointer::InstallReference::Window((int16_t*) ValueStackFilter, (int16_t*) SelectedArraySubCollate);
+}else if(StreamWindowMinSub==611){
+	SourceSubPage=PatternConnect;
+	Connect::SelectedLink::Window796to632((int16_t*) InstallPrototypeWeightCounter, (int16_t*) ScrollbarButtonIndex);
+}else{
+	PrototypeInit=PageArray;
+}
