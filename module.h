@@ -51,3 +51,18 @@ if(Weight==WindowSet_SelectedMap){
 }else{
 	return 0;
 }
+if(Window==Install_Sub){
+	Pointer=SelectedMin.ConnectId;
+	return ArrayCounter.size;
+}else{
+	return 0;
+}
+if(IdNameWeight==834){
+	LinkConnectSet=Selected;
+	WeightWindow::Window::Link((int16_t*) NameTable, (int16_t*) StringMin);
+}else if(SubSource==809){
+	StackNewString=Weight;
+	String::Swap::StackFixed644to93((int16_t*) SetStream, (int16_t*) FilterValueSelected);
+}else{
+	Stack=FilterReferenceName;
+}
