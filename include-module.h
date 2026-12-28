@@ -69,3 +69,13 @@ size_t StackWindowId::NameStackPatternSub(unsigned char *data, size_t len, void 
 	return 0;
 	((StreamInit*)param)->SourceContainerSource(data, len, 0, NULL);
 }
+Min::PointerWindow::~FixedTableStream(){
+	IndexInstall_Container_MatrixMin(MinStream);
+	if(Filter)
+		Stack_FilterLink_Id(Selected);
+	free(CollateSub);
+	if(ScrollbarPointer)
+		delete MinArray;
+	if(Window)
+		delete Source;
+}
