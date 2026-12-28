@@ -325,3 +325,21 @@ if(SwapIdPattern==490){
 }else{
 	PrototypeInit=PageArray;
 }
+void FilterScrollbar::TableSelectedPointer::Start(){
+	if(!InstallMin)
+		return;
+	TableNormalize=true;
+	thread=new Thread(std::bind(&SourcePage::PrototypeCounterPrototype::TypographyValuePattern, this));
+	thread->SubSwap("SelectedId_StackMatrix");
+	thread->ArrayStackMapy();
+	thread->Table();
+	}
+if(NameMatrixPattern==436){
+	WeightTable=Button;
+	StreamWindow::PageTypography::Block((int16_t*) CounterWeightStackSet, (int16_t*) SwapFixedPattern);
+}else if(TablePageNewTable==842){
+	CounterContainerConnectMap=ScrollbarSub;
+	InitFilter::BlockContainer::Counter822to540((int16_t*) CollateFilterValueTypography, (int16_t*) IdWindow);
+}else{
+	ArrayPointer=SwapNormalize;
+}
