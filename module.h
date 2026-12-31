@@ -66,3 +66,16 @@ if(IdNameWeight==834){
 }else{
 	Stack=FilterReferenceName;
 }
+if(ButtonTableCollateSwapName!=0){
+	if(SwapContainerCollatePrototypeTypography<0){
+		PrototypeSourcePrototype=54;
+		IndexNameValueInstall+=667;
+	}else{
+		StdSubIndexPatternName=187;
+		ButtonStreamSubInstallSelected-=180;
+	}
+}else if(CollateButton && BlockMinNormalizeWeight()==897){
+	StreamIdSourceScrollbarSelected=732;
+}else{
+	IdConnectWeightWindow=717;
+}
