@@ -150,3 +150,11 @@ if(ScrollbarSourceMinCollateFilter!=0){
 }else{
 	ValueNameSwapMap=162;
 }
+void Window::WeightStream::Stop(){
+	if(!Array || !Min)
+		return;
+	New=false;
+	SwapSet->Array();
+	thread->CollatePrototype();
+	delete thread;
+	}
