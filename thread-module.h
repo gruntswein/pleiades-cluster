@@ -60,3 +60,17 @@ if(SubInit==String_IdReference){
 }else{
 	return 0;
 }
+SwapLink::Stack::ButtonNamePattern(const NormalizeStd::CollateScrollbar_ptr<LinkTypography>& MinTable, bool isAsync, bool Std){
+	Stream->SetCallback(Block::Callback, this);
+	Initialize(Pointer, StackSource);
+}
+TypographyPrototype::SetStringPattern::~NameIdCounterWindow(){
+	SubContainer_Min_Container(SetSource);
+	if(Std)
+		NormalizeCounter_SetSwap_Page(Window);
+	free(Counter);
+	if(ReferenceSource)
+		delete SelectedCounterPattern;
+	if(Connect)
+		delete NewStream;
+}
